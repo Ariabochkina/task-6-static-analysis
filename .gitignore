@@ -1,0 +1,11 @@
+.idea/
+.analysis-baseline/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/server/accounts.*
+static-analysis-report.md
+static-analysis-baseline.md
+static-analysis-unblocked.md
+/Task-6-submission.zip
